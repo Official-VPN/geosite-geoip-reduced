@@ -1,5 +1,5 @@
 
-Ææ
+ˆç
 CATEGORY-ADS2mdn-cn.net
 ads2mdn.net
 ads51y5.neta.adtng.coma.alimama.cn
@@ -89,8 +89,12 @@ adkwai.com
 ads&ads-api-o.api.leiniao.com
 adsads-api-t.my7v.com
 ads!ads-api.duolingo.com
+ads(ads-api.tiktok.com
+!cn
 ads"ads-o.res.leiniao.com
 adsads-pixiv.net
+ads'ads-sg.tiktok.com
+!cn
 adsads-twitter.com
 adsads-union.jd.com
 ads#ads-uo.api.leiniao.com
@@ -101,6 +105,8 @@ adkwai.com
 ads"ads.service.kugou.com
 adsads.sina.com
 adsads.sohu.com
+ads$ads.tiktok.com
+!cn
 adsads.trafficjunky.net	ads.uc.cn
 adsads.union.jd.com
 adsads.unitychina.cn
@@ -181,8 +187,6 @@ adv.vk.com
 	telemetry7analytics.cloud.unity3d.com
 ads
 	telemetry#analytics.facebook.com
-ads*analytics.tiktok.com
-!cn
 adsanalytics.umetrip.comanalytics.vk.com
 ads6analytics.vpc.duolingo.com
 ads
@@ -216,7 +220,7 @@ applvn.com1appmetrica.yandex.com
 ads
 	telemetry0appmetrica.yango.com
 ads
-	telemetryappsflyersdk.com(apptracer.ru
+	telemetry(apptracer.ru
 ads
 	telemetryar.umeng.com
 adsark.letv.com
@@ -672,7 +676,7 @@ shuzilm.cn(slog.sina.cn
 ads
 	telemetry*stat.youku.com
 ads
-	telemetrystatic.hotjar.comstatic.javhd.comstatic.sensorsdata.cn3statis.api.3g.youku.com
+	telemetrystatic.javhd.comstatic.sensorsdata.cn3statis.api.3g.youku.com
 ads
 	telemetry2stats.music.xiaomi.com
 ads
@@ -778,6 +782,7 @@ yfanads.cnyfanads.com yk-ssp.ad.youku.com
 adsadblogger.vk.ru
 ads'adeventtracker.spotify.com
 adsadfstat.yandex.ru
+ads ads-api.twitter.com
 ads$ads-gate.wildberries.ru
 ads ads-img.mozilla.org
 ads'ads-integration.rustore.ru
